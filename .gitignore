@@ -1,0 +1,45 @@
+# Build directories
+cmake-build-*/
+build/
+out/
+
+# Qt generated
+*.qmlc
+*.jsc
+moc_*
+qrc_*
+ui_*.h
+*_autogen/
+.qmake.cache
+.qmake.stash
+qmldir.qmltypes
+
+# IDE
+.idea/
+.vscode/
+.qtcreator/
+*.user
+*.creator.user*
+CMakeLists.txt.user*
+*.swp
+*.swo
+*~
+
+# Compiled
+*.o
+*.obj
+*.exe
+*.app
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WIP assets
+resources/models/dev/
